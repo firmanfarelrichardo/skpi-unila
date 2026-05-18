@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SKPI Universitas Lampung</title>
+    <!-- Modern Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app-body">
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_Unila.png/600px-Logo_Unila.png"
+                    alt="Logo" class="sidebar-logo"
+                    onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI1MCIgZmlsbD0iIzMzN0FCNyIvPjwvc3ZnPg=='">
+                <span class="brand-text">SKPI Unila</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item active">
+                    <i class="ph ph-squares-four"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="input_prestasi.html" class="nav-item">
+                    <i class="ph ph-plus-circle"></i>
+                    <span>Input Prestasi</span>
+                </a>
+                <a href="status_verifikasi.html" class="nav-item">
+                    <i class="ph ph-check-circle"></i>
+                    <span>Status Verifikasi</span>
+                </a>
+                <a href="bobot_kegiatan.html" class="nav-item">
+                    <i class="ph ph-list-numbers"></i>
+                    <span>Bobot Kegiatan</span>
+                </a>
+                <a href="pengaturan_akun.html" class="nav-item">
+                    <i class="ph ph-gear"></i>
+                    <span>Pengaturan Akun</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="nav-item text-danger">
+                    <i class="ph ph-sign-out"></i>
+                    <span>Keluar</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="hamburger-menu" id="hamburger-menu"><i class="ph ph-list"></i></button>
+                    <h2 class="page-title">Dashboard</h2>
+                </div>
+                <div class="topbar-right">
+                    <div class="user-profile">
+                        <div class="user-info">
+                            <span class="user-name">Bagas Kurniawan</span>
+                            <span class="user-role">Mahasiswa Teknik Informatika</span>
+                        </div>
+                        <div class="avatar">
+                            <img src="https://ui-avatars.com/api/?name=Bagas+Kurniawan&background=eef2f6&color=337ab7"
+                                alt="Avatar">
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="content-container">
+
+                <div class="welcome-card glass-panel">
+                    <div class="welcome-text">
+                        <h3>Selamat datang kembali, Bagas! 👋</h3>
+                        <p>Pantau progres pengumpulan poin SKPI Anda di sini. Jangan lupa untuk melengkapi sertifikat
+                            sebelum yudisium.</p>
+                    </div>
+                    <div class="welcome-illustration">
+                        <i class="ph-duotone ph-graduation-cap"></i>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Progress Card -->
+                    <div class="stat-card glass-panel highlight">
+                        <div class="stat-header">
+                            <div class="stat-icon bg-blue">
+                                <i class="ph ph-trend-up"></i>
+                            </div>
+                            <h4>Progres Poin</h4>
+                        </div>
+                        <div class="stat-body">
+                            <div class="progress-details">
+                                <span class="points-current">150</span>
+                                <span class="points-total">/ 200 Poin</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 75%;"></div>
+                            </div>
+                            <p class="progress-hint">Anda membutuhkan 50 poin lagi untuk mencapai batas minimal.</p>
+                        </div>
+                    </div>
+
+                    <!-- Verified Docs -->
+                    <div class="stat-card glass-panel">
+                        <div class="stat-header">
+                            <div class="stat-icon bg-green">
+                                <i class="ph ph-check-circle"></i>
+                            </div>
+                            <h4>Dokumen Terverifikasi</h4>
+                        </div>
+                        <div class="stat-body">
+                            <div class="stat-number">12</div>
+                            <p class="stat-desc">Sertifikat telah disetujui oleh pengelola.</p>
+                        </div>
+                    </div>
+
+                    <!-- Pending Docs -->
+                    <div class="stat-card glass-panel">
+                        <div class="stat-header">
+                            <div class="stat-icon bg-orange">
+                                <i class="ph ph-clock-countdown"></i>
+                            </div>
+                            <h4>Menunggu Verifikasi</h4>
+                        </div>
+                        <div class="stat-body">
+                            <div class="stat-number">3</div>
+                            <p class="stat-desc">Dokumen sedang dalam proses pengecekan.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

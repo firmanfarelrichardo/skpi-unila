@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login SSO - SKPI Universitas Lampung</title>
+    <!-- Modern Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    <div class="login-wrapper">
+        <div class="login-glass-card">
+            <div class="login-header">
+                <div class="logo-container">
+                    <!-- Placeholder for Unila Logo in Hi-Fi -->
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_Unila.png/600px-Logo_Unila.png" alt="Logo Unila" class="unila-logo-hifi" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI1MCIgZmlsbD0iIzMzN0FCNyIvPjwvc3ZnPg=='">
+                </div>
+                <h1>Sistem Informasi SKPI</h1>
+                <p>Universitas Lampung</p>
+            </div>
+            
+            <div class="login-body-content">
+                <div class="info-alert">
+                    <i class="ph ph-info"></i>
+                    <span>Akses sistem kini terintegrasi penuh dengan <strong>Single Sign-On (SSO)</strong> Universitas Lampung.</span>
+                </div>
+                
+                <button class="btn btn-sso" onclick="window.location.href='dashboard.html'">
+                    <i class="ph ph-student"></i>
+                    Login SSO Mahasiswa
+                </button>
+                
+                <button class="btn btn-outline" onclick="window.location.href='login_pengelola.html'">
+                    <i class="ph ph-user-gear"></i>
+                    Login Sebagai Pengelola
+                </button>
+            </div>
+            
+            <div class="login-footer">
+                <p>&copy; 2026 Universitas Lampung. All Rights Reserved.</p>
+                <div class="bsre-logo">
+                    <!-- Icon placeholder for Balai Sertifikasi Elektronik -->
+                    <i class="ph-fill ph-shield-check"></i> Dilindungi oleh BSrE
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

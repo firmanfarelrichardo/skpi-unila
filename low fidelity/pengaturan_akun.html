@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaturan Akun - Wireframe SKPI</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .settings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="nav-menu">
+                <a href="dashboard.html" class="nav-item">Dashboard</a>
+                <a href="input_prestasi.html" class="nav-item">Input Prestasi</a>
+                <a href="status_verifikasi.html" class="nav-item">Status Verifikasi</a>
+                <a href="bobot_kegiatan.html" class="nav-item">Bobot Kegiatan</a>
+                <a href="pengaturan_akun.html" class="nav-item active">Pengaturan Akun</a>
+            </div>
+            <div style="margin-top: auto; padding-top: 20px;">
+                <a href="index.html" class="nav-item">Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <button class="hamburger-menu"
+                    onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+                <div class="breadcrumbs">Dashboard > Pengaturan Akun</div>
+                <div class="user-info">Bagas Kurniawan (Mahasiswa)</div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="page-content">
+                <h2>Pengaturan Akun</h2>
+                <p>Ubah username dan kata sandi Anda di sini.</p>
+
+                <div class="settings-grid">
+                    <div class="card">
+                        <h3>Ganti Username / User Alias</h3>
+                        <div class="form-group" style="margin-top: 15px;">
+                            <label>Username/User Alias Baru</label>
+                            <input type="text" class="input-field" placeholder="Masukkan alias baru">
+                        </div>
+                        <div class="form-actions" style="margin-top: 15px;">
+                            <button class="btn btn-primary">Simpan Username</button>
+                            <button class="btn btn-secondary">Batal</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Ganti Password</h3>
+                        <div class="form-group" style="margin-top: 15px;">
+                            <label>Password Baru</label>
+                            <input type="password" class="input-field" placeholder="New Password">
+                        </div>
+                        <div class="form-group" style="margin-top: 15px;">
+                            <label>Ulangi Password Baru</label>
+                            <input type="password" class="input-field" placeholder="Retype New Password">
+                        </div>
+                        <div class="form-actions" style="margin-top: 15px;">
+                            <button class="btn btn-primary">Ganti Password</button>
+                            <button class="btn btn-secondary">Batal</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

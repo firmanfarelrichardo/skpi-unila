@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bobot Kegiatan - SKPI Universitas Lampung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app-body">
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_Unila.png/600px-Logo_Unila.png"
+                    alt="Logo" class="sidebar-logo">
+                <span class="brand-text">SKPI Unila</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <i class="ph ph-squares-four"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="input_prestasi.html" class="nav-item">
+                    <i class="ph ph-plus-circle"></i>
+                    <span>Input Prestasi</span>
+                </a>
+                <a href="status_verifikasi.html" class="nav-item">
+                    <i class="ph ph-check-circle"></i>
+                    <span>Status Verifikasi</span>
+                </a>
+                <a href="bobot_kegiatan.html" class="nav-item active">
+                    <i class="ph ph-list-numbers"></i>
+                    <span>Bobot Kegiatan</span>
+                </a>
+                <a href="pengaturan_akun.html" class="nav-item">
+                    <i class="ph ph-gear"></i>
+                    <span>Pengaturan Akun</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="nav-item text-danger">
+                    <i class="ph ph-sign-out"></i>
+                    <span>Keluar</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="hamburger-menu" id="hamburger-menu"><i class="ph ph-list"></i></button>
+                    <h2 class="page-title">Bobot Jenis Kegiatan</h2>
+                </div>
+                <div class="topbar-right">
+                    <div class="user-profile">
+                        <div class="user-info">
+                            <span class="user-name">Bagas Kurniawan</span>
+                            <span class="user-role">Mahasiswa Teknik Informatika</span>
+                        </div>
+                        <div class="avatar">
+                            <img src="https://ui-avatars.com/api/?name=Bagas+Kurniawan&background=eef2f6&color=337ab7"
+                                alt="Avatar">
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-container">
+                <div class="glass-panel table-container">
+                    <div class="table-header-info">
+                        <h3>Daftar Bobot Nilai Kegiatan Dalam SKPI</h3>
+                        <p class="text-muted">Cari dan filter panduan nilai bobot berdasarkan tingkat, jabatan, atau
+                            bidang.</p>
+                    </div>
+
+                    <div class="table-toolbar">
+                        <div class="search-box">
+                            <i class="ph ph-magnifying-glass"></i>
+                            <input type="text" id="live-search" placeholder="Cari nama kegiatan...">
+                        </div>
+                        <div class="filter-box">
+                            <i class="ph ph-funnel"></i>
+                            <select id="filter-tingkat">
+                                <option value="all">Semua Tingkat</option>
+                                <option value="internasional">Internasional</option>
+                                <option value="nasional">Nasional</option>
+                                <option value="provinsi">Provinsi</option>
+                            </select>
+                        </div>
+                        <div class="filter-box">
+                            <i class="ph ph-user"></i>
+                            <select id="filter-jabatan">
+                                <option value="all">Semua Jabatan</option>
+                                <option value="ketua">Ketua</option>
+                                <option value="anggota">Anggota</option>
+                            </select>
+                        </div>
+                        <div class="filter-box">
+                            <i class="ph ph-bookmarks"></i>
+                            <select id="filter-bidang">
+                                <option value="all">Semua Bidang</option>
+                                <option value="organisasi">Organisasi</option>
+                                <option value="lomba">Lomba/Kompetisi</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th width="5%">No</th>
+                                    <th width="30%">Jenis Kegiatan</th>
+                                    <th width="15%">Tingkat Kegiatan</th>
+                                    <th width="15%">Jabatan</th>
+                                    <th width="10%">Bobot Nilai</th>
+                                    <th width="25%">Bidang</th>
+                                </tr>
+                            </thead>
+                            <tbody id="bobot-table-body">
+                                <tr class="data-row" data-tingkat="internasional" data-jabatan="ketua"
+                                    data-bidang="organisasi">
+                                    <td>1</td>
+                                    <td>
+                                        <div class="activity-name">Pengurus Organisasi Intrakampus</div>
+                                    </td>
+                                    <td>Internasional</td>
+                                    <td>Ketua</td>
+                                    <td><span class="text-success font-bold">40</span></td>
+                                    <td>Bidang Organisasi Dan Kepemimpinan</td>
+                                </tr>
+                                <tr class="data-row" data-tingkat="internasional" data-jabatan="anggota"
+                                    data-bidang="organisasi">
+                                    <td>2</td>
+                                    <td>
+                                        <div class="activity-name">Pengurus Organisasi Intrakampus</div>
+                                    </td>
+                                    <td>Internasional</td>
+                                    <td>Wakil Ketua</td>
+                                    <td><span class="text-success font-bold">25</span></td>
+                                    <td>Bidang Organisasi Dan Kepemimpinan</td>
+                                </tr>
+                                <tr class="data-row" data-tingkat="nasional" data-jabatan="ketua" data-bidang="lomba">
+                                    <td>3</td>
+                                    <td>
+                                        <div class="activity-name">Lomba Web Design Nasional</div>
+                                    </td>
+                                    <td>Nasional</td>
+                                    <td>Ketua Tim</td>
+                                    <td><span class="text-success font-bold">30</span></td>
+                                    <td>Bidang Minat dan Bakat</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

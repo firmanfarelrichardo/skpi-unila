@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Status Verifikasi - SKPI Universitas Lampung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app-body">
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_Unila.png/600px-Logo_Unila.png"
+                    alt="Logo" class="sidebar-logo"
+                    onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI1MCIgZmlsbD0iIzMzN0FCNyIvPjwvc3ZnPg=='">
+                <span class="brand-text">SKPI Unila</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <i class="ph ph-squares-four"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="input_prestasi.html" class="nav-item">
+                    <i class="ph ph-plus-circle"></i>
+                    <span>Input Prestasi</span>
+                </a>
+                <a href="status_verifikasi.html" class="nav-item active">
+                    <i class="ph ph-check-circle"></i>
+                    <span>Status Verifikasi</span>
+                </a>
+                <a href="bobot_kegiatan.html" class="nav-item">
+                    <i class="ph ph-list-numbers"></i>
+                    <span>Bobot Kegiatan</span>
+                </a>
+                <a href="pengaturan_akun.html" class="nav-item">
+                    <i class="ph ph-gear"></i>
+                    <span>Pengaturan Akun</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="nav-item text-danger">
+                    <i class="ph ph-sign-out"></i>
+                    <span>Keluar</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="hamburger-menu" id="hamburger-menu"><i class="ph ph-list"></i></button>
+                    <h2 class="page-title">Status Verifikasi Dokumen</h2>
+                </div>
+                <div class="topbar-right">
+                    <div class="user-profile">
+                        <div class="user-info">
+                            <span class="user-name">Bagas Kurniawan</span>
+                            <span class="user-role">Mahasiswa Teknik Informatika</span>
+                        </div>
+                        <div class="avatar">
+                            <img src="https://ui-avatars.com/api/?name=Bagas+Kurniawan&background=eef2f6&color=337ab7"
+                                alt="Avatar">
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-container">
+                <div class="glass-panel table-container">
+                    <div class="table-header-info">
+                        <h3>Riwayat Dokumen yang Diunggah</h3>
+                        <p class="text-muted">Pantau status persetujuan dokumen prestasi Anda oleh pengelola di sini.
+                        </p>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th width="5%">No</th>
+                                    <th width="40%">Nama Kegiatan</th>
+                                    <th width="20%">Tanggal Input</th>
+                                    <th width="15%">Poin</th>
+                                    <th width="20%">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>
+                                        <div class="activity-name font-medium">Juara 1 Lomba Web Design Nasional</div>
+                                        <div class="text-muted small-text">Kategori: Lomba/Kompetisi</div>
+                                    </td>
+                                    <td>12 Mei 2026</td>
+                                    <td><span class="text-success font-bold">+50</span></td>
+                                    <td>
+                                        <span class="status-badge status-verified">
+                                            <i class="ph-fill ph-check-circle"></i> Terverifikasi
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>
+                                        <div class="activity-name font-medium">Ketua Himpunan Mahasiswa Jurusan</div>
+                                        <div class="text-muted small-text">Kategori: Kepengurusan Organisasi</div>
+                                    </td>
+                                    <td>14 Mei 2026</td>
+                                    <td><span class="text-warning font-bold">--</span></td>
+                                    <td>
+                                        <span class="status-badge status-pending">
+                                            <i class="ph-fill ph-clock"></i> Menunggu
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>
+                                        <div class="activity-name font-medium">Peserta Seminar IT Nasional</div>
+                                        <div class="text-muted small-text">Kategori: Mengikuti Seminar</div>
+                                    </td>
+                                    <td>15 Mei 2026</td>
+                                    <td><span class="text-danger font-bold">0</span></td>
+                                    <td>
+                                        <span class="status-badge status-rejected">
+                                            <i class="ph-fill ph-x-circle"></i> Ditolak
+                                        </span>
+                                        <div class="rejection-note">Note: Dokumen sertifikat tidak terbaca (blur). Harap
+                                            unggah ulang.</div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

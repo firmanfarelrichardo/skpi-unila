@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Prestasi - Low Fidelity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="nav-menu">
+                <a href="dashboard.html" class="nav-item">Dashboard</a>
+                <a href="input_prestasi.html" class="nav-item active">Input Prestasi</a>
+                <a href="status_verifikasi.html" class="nav-item">Status Verifikasi</a>
+                <a href="bobot_kegiatan.html" class="nav-item">Bobot Kegiatan</a>
+                <a href="pengaturan_akun.html" class="nav-item">Pengaturan Akun</a>
+            </div>
+            <div style="margin-top: auto; padding-top: 20px;">
+                <a href="index.html" class="nav-item">Logout</a>
+            </div>
+        </aside>
+        <main class="content">
+            <header class="topbar">
+                <button class="hamburger-menu"
+                    onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+                <div class="breadcrumbs">Dashboard > Input Prestasi</div>
+                <div class="user-info">Bagas Kurniawan (Mahasiswa)</div>
+            </header>
+            <div class="page-content">
+                <h2>Input Prestasi / Kegiatan</h2>
+
+                <div class="toolbar" style="display: flex; gap: 10px; margin-bottom: 20px;">
+                    <button class="btn btn-primary" onclick="window.location.href='form_input_prestasi.html'">+ Tambah</button>
+                    <button class="btn btn-secondary">↻ Reload</button>
+                </div>
+
+                <div class="search-filter-section">
+                    <input type="text" id="live-search" class="input-placeholder search-bar"
+                        placeholder="Live-Search: Ketik nama kegiatan (misal: Lomba)...">
+                    <select class="input-placeholder filter-dropdown">
+                        <option>Semua Kategori</option>
+                        <option>Keilmuan dan Penalaran</option>
+                        <option>Minat dan Bakat</option>
+                        <option>Organisasi dan Kepemimpinan</option>
+                    </select>
+                </div>
+
+                <div class="table-placeholder">
+                    <div class="table-header">
+                        <span>No</span>
+                        <span style="flex: 3;">Judul/Kegiatan</span>
+                        <span style="flex: 2;">Jenis Kegiatan</span>
+                        <span style="flex: 2;">Tingkat Kegiatan</span>
+                        <span style="flex: 2;">Jabatan</span>
+                    </div>
+                    <div class="table-row">
+                        <span>1</span>
+                        <span style="flex: 3;">Juara 1 Lomba Web Design</span>
+                        <span style="flex: 2;">Lomba / Kompetisi</span>
+                        <span style="flex: 2;">Nasional</span>
+                        <span style="flex: 2;">Ketua Tim</span>
+                    </div>
+                    <div class="table-row">
+                        <span>2</span>
+                        <span style="flex: 3;">Pengurus BEM Universitas</span>
+                        <span style="flex: 2;">Pengurus Organisasi Intrakampus</span>
+                        <span style="flex: 2;">Universitas</span>
+                        <span style="flex: 2;">Anggota</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
